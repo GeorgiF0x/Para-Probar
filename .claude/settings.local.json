@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(./mvnw spring-boot:run:*)",
+      "Bash(ssh -i ~/.ssh/vps_hetzner -o StrictHostKeyChecking=no root@5.75.163.121 \"echo ''✅ Conexión exitosa al VPS'' && uname -a\")",
+      "Bash(ssh -i ~/.ssh/vps_hetzner root@5.75.163.121 \"curl -sSL https://dokploy.com/install.sh | sh\")",
+      "Bash(openssl rand:*)",
+      "Bash(ssh -i ~/.ssh/vps_hetzner root@5.75.163.121 'docker logs $(docker ps -q -f name=traefik) 2>&1 | tail -30')",
+      "Bash(ssh -i ~/.ssh/vps_hetzner root@5.75.163.121 \"docker ps --format ''table {{.Names}}\\t{{.Status}}'' | grep -E ''traefik|n8n''\")",
+      "Bash(ssh -i ~/.ssh/vps_hetzner root@5.75.163.121 'docker logs $(docker ps -q -f name=n8n-n8nwithpostgres) 2>&1 | tail -50')",
+      "Bash(ssh:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
